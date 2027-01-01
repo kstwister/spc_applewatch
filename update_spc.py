@@ -8,9 +8,9 @@ import shapefile
 from shapely.geometry import Point, shape
 
 
-# Marlborough, Missouri
-LATITUDE = 38.5709
-LONGITUDE = -90.3375
+# KS
+LATITUDE = 39.0229
+LONGITUDE = -94.7146
 
 #kansas/shawnee
 #39.0229
